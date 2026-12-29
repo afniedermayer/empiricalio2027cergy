@@ -1,0 +1,16 @@
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/.venv/
+*.aux
+*.log
+*.synctex.gz
+*.snm
+*.toc
+*.nav
+*.out
+*.bak
+.env
+.env.*
+*.pem
+*.key
+
